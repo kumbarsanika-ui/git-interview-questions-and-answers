@@ -81,3 +81,43 @@
 20. **What is a Git tag?**  
 	A tag marks a specific commit, often to identify a release.  
 	**Example:** `git tag v1.0.0` marks the current commit as version 1.0.0.
+
+21. **How do you delete a branch locally and remotely?**  
+	Use `git branch -d branch_name` to delete locally and `git push origin --delete branch_name` to delete remotely.  
+	**Example:** `git branch -d feature/login` and `git push origin --delete feature/login`.
+
+22. **How do you stash changes?**  
+	Use `git stash` to temporarily save uncommitted changes.  
+	**Example:** `git stash` saves changes; `git stash pop` restores them.
+
+23. **What is a detached HEAD state?**  
+	It means you are not on a branch, but on a specific commit.  
+	**Example:** `git checkout <commit-hash>` puts you in detached HEAD.
+
+24. **How do you revert a commit?**  
+	Use `git revert <commit-hash>` to create a new commit that undoes the changes.  
+	**Example:** `git revert a1b2c3d`.
+
+25. **How do you see the difference between two commits?**  
+	Use `git diff commit1 commit2`.  
+	**Example:** `git diff HEAD~1 HEAD` shows changes between the last two commits.
+
+26. **How do you rename a branch?**  
+	Use `git branch -m new_name`.  
+	**Example:** `git branch -m main master`.
+
+27. **How do you list all branches?**  
+	Use `git branch` for local and `git branch -r` for remote branches.  
+	**Example:** `git branch -a` lists all branches.
+
+28. **How do you configure your Git username and email?**  
+	Use `git config --global user.name "Your Name"` and `git config --global user.email "you@example.com"`.  
+	**Example:** `git config --global user.name "Alice"`.
+
+29. **How do you clone a specific branch?**  
+	Use `git clone -b branch_name <repo_url>`.  
+	**Example:** `git clone -b develop https://github.com/user/project.git`.
+
+30. **How do you squash commits?**  
+	Use interactive rebase: `git rebase -i HEAD~n` and mark commits as squash.  
+	**Example:** `git rebase -i HEAD~3` to squash the last 3 commits.
